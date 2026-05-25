@@ -1,0 +1,35 @@
+{
+  "showAnnouncement": false,
+  "announcementText": "⚠ New V2 Update Available!",
+
+  "showContactButton": true,
+  "contactButtonText": "CONTACT ME",
+  "contactButtonUrl": "https://t.me/blackbhaiya",
+
+  "showAnnouncementButton": false,
+  "announcementButtonText": "DOWNLOAD MOD",
+  "announcementButtonUrl": "https://yourdownloadlink.com"
+}
+{
+  "LockApp": false,
+  "Link": "https://t.me/+Xu-yCMA743w2Mjhl"
+}
+
+{
+  "AdminUrl": "https://t.me/black_bhaiya",
+  "Marquee": "Message the admin to buy a VIP key. Only paid users allowed.",
+  "Users": [
+    {
+      "ID": "3BA4A93F018DC799",
+      "Expiry": "27/12/2026"
+    },
+    {
+      "ID": "8807AB188E860B1F",
+      "Expiry": "01/01/2100"
+    },
+    {
+      "ID": "B8D8DB7D8EB35823",
+      "Expiry": "28/12/2100"
+    }
+  ]
+}
